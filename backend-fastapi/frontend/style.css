@@ -1,0 +1,306 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #1e3c72,
+        #2a5298,
+        #6dd5ed
+    );
+
+    min-height: 100vh;
+    padding: 30px;
+}
+
+/* Heading */
+
+h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 35px;
+    font-size: 40px;
+    letter-spacing: 1px;
+}
+
+/* Search Section */
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.search-container input {
+
+    width: 320px;
+    padding: 14px;
+
+    border: none;
+    border-radius: 12px;
+
+    font-size: 16px;
+
+    background: rgba(255,255,255,0.2);
+
+    color: white;
+
+    backdrop-filter: blur(10px);
+
+    outline: none;
+}
+
+.search-container input::placeholder {
+    color: #f1f1f1;
+}
+
+/* Search Button */
+
+.search-container button {
+
+    padding: 14px 24px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: #00c6ff;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.search-container button:hover {
+
+    background: #0072ff;
+
+    transform: scale(1.05);
+}
+
+/* Inventory Cards Container */
+
+#inventory-container {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 25px;
+}
+
+/* Inventory Card */
+
+.card {
+
+    width: 260px;
+
+    padding: 25px;
+
+    border-radius: 18px;
+
+    background: rgba(255,255,255,0.15);
+
+    backdrop-filter: blur(15px);
+
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.25);
+
+    color: white;
+
+    transition: 0.4s;
+}
+
+/* Card Hover Animation */
+
+.card:hover {
+
+    transform: translateY(-10px) scale(1.03);
+
+    box-shadow: 0px 12px 25px rgba(0,0,0,0.35);
+}
+
+/* Low Stock Highlight */
+
+.low-stock {
+
+    border-left: 8px solid #ff4d4d;
+}
+
+/* Available Stock */
+
+.card h2 {
+
+    margin-bottom: 15px;
+
+    color: #ffffff;
+}
+
+.card p {
+
+    margin: 10px 0;
+
+    font-size: 17px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .search-container {
+
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .search-container input {
+
+        width: 90%;
+    }
+
+    .card {
+
+        width: 90%;
+    }
+}
+.summary {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.summary-card {
+    width: 220px;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    text-align: center;
+    color: white;
+}
+
+.card button {
+
+    margin-top: 10px;
+    margin-right: 10px;
+
+    padding: 10px 15px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #00c6ff;
+    color: white;
+
+    cursor: pointer;
+}
+
+.card button:hover {
+
+    background: #0072ff;
+}
+/* Authentication Pages */
+
+.auth-container {
+
+    width: 350px;
+
+    margin: 100px auto;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.15);
+
+    backdrop-filter: blur(15px);
+
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.25);
+
+    text-align: center;
+
+    color: white;
+}
+
+.auth-container h1 {
+
+    margin-bottom: 25px;
+}
+
+.auth-container input {
+
+    width: 100%;
+
+    padding: 14px;
+
+    margin: 12px 0;
+
+    border: none;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    background: rgba(255,255,255,0.2);
+
+    color: white;
+
+    font-size: 16px;
+}
+
+.auth-container input::placeholder {
+
+    color: #f1f1f1;
+}
+
+.auth-container button {
+
+    width: 100%;
+
+    padding: 14px;
+
+    margin-top: 15px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #00c6ff;
+
+    color: white;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.auth-container button:hover {
+
+    background: #0072ff;
+
+    transform: scale(1.03);
+}
+
+.auth-container a {
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
